@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Download, Share, SquarePlus, X } from "lucide-react";
 
-const DISMISS_KEY = "vitazia-install-prompt-dismissed";
+const DISMISS_KEY = "bodyshrine-install-prompt-dismissed";
 
 interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
