@@ -6,6 +6,7 @@ import { LoadingSpinner } from "@/components/ui-cards";
 import { PageHero, HeroStat, SectionCard } from "@/components/app-ui";
 import { Mail, Phone, MapPin, Heart, Ruler, Scale, Target, Calendar, Smartphone } from "lucide-react";
 import { formatGoal } from "@/lib/format";
+import { InstallAppCardBody } from "@/components/install-prompt";
 
 export const Route = createFileRoute("/profile")({
   component: ProfilePage,
@@ -116,10 +117,7 @@ function ProfilePage() {
         </SectionCard>
 
         <SectionCard icon={<Smartphone className="h-4.5 w-4.5" />} iconTint="sky" title="Install the app">
-          <p className="text-sm text-muted-foreground">
-            Add The Body Shrine - Meadows to your home screen for quick, full-screen access — look for the
-            install banner, or use your browser's "Add to Home Screen" option.
-          </p>
+          <InstallAppCardBody />
         </SectionCard>
       </div>
     </PageShell>
