@@ -77,7 +77,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
-      { title: "The Body Shrine - Thane — Client Portal" },
+      { title: "The Body Shrine - Thane - Client Portal" },
       { name: "description", content: "Your personal nutrition journey" },
     ],
   }),
