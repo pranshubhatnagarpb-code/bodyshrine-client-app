@@ -60,7 +60,7 @@
   --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, sans-serif;
 
-  /* The Body Shrine - Meadows palette: deep forest green + warm neutrals */
+  /* The Body Shrine - Thane palette: deep forest green + warm neutrals */
   --background: oklch(0.985 0.004 150);
   --foreground: oklch(0.18 0.03 240);
   --card: oklch(1 0 0);

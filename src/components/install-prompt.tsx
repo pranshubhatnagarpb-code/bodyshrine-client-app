@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { CheckCircle2, Download, EllipsisVertical, Share, SquarePlus, X } from "lucide-react";
 import { useInstall, type Platform } from "@/lib/install";
 
-const APP_NAME = "The Body Shrine - Meadows";
+const APP_NAME = "The Body Shrine - Thane";
 
 // Closing the pop-up hides it only for this visit (this browser tab). The next
 // time the client opens the link it shows again, until the app is installed.

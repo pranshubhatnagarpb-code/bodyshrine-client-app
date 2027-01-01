@@ -96,7 +96,7 @@ type ModifiedMealSlot = { label: string; time: string; description: string };
 // ---------------------------------------------------------------------------
 
 const CLINIC_CONTACT = {
-  name: 'The Body Shrine - Meadows',
+  name: 'The Body Shrine - Thane',
   email: 'thebodyshrine@gmail.com',
   phone: '+91-9821559999',
 };
@@ -487,7 +487,7 @@ async function openPlanAsPdf(
 
     body = `
       <div class="header">
-        ${logoDataUrl ? `<img src="${logoDataUrl}" alt="The Body Shrine - Meadows Logo"/>` : ""}
+        ${logoDataUrl ? `<img src="${logoDataUrl}" alt="The Body Shrine - Thane Logo"/>` : ""}
         <h1>Diet Plan for ${clientName}</h1>
         <p>Personalized plan for ${clientName}</p>
       </div>
@@ -548,7 +548,7 @@ async function openPlanAsPdf(
     // Fallback for non-AI plans: just show instructions
     body = `
       <div class="header">
-        ${logoDataUrl ? `<img src="${logoDataUrl}" alt="The Body Shrine - Meadows Logo"/>` : ""}
+        ${logoDataUrl ? `<img src="${logoDataUrl}" alt="The Body Shrine - Thane Logo"/>` : ""}
         <h1>Diet Plan for ${clientName}</h1>
       </div>
       ${plan.instructions ? `<div class="intro">${sanitizeRichText(plan.instructions.replace(/\n/g, "<br/>"))}</div>` : ""}
@@ -601,7 +601,7 @@ async function openPlanAsPdf(
 </head>
 <body>
   ${body}
-  <div class="footer">© ${new Date().getFullYear()} The Body Shrine - Meadows — Personalized Nutrition Plan</div>
+  <div class="footer">© ${new Date().getFullYear()} The Body Shrine - Thane — Personalized Nutrition Plan</div>
 </body>
 </html>`;
 

@@ -47,7 +47,7 @@ function LoginPage() {
           <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-white/15 ring-1 ring-white/20">
             <Leaf className="h-8 w-8" />
           </div>
-          <h1 className="font-display text-2xl font-bold">The Body Shrine - Meadows</h1>
+          <h1 className="font-display text-2xl font-bold">The Body Shrine - Thane</h1>
           <p className="mt-1 text-sm text-white/80">Your nutrition journey, simplified</p>
         </div>
       </div>
